@@ -48,9 +48,9 @@ class Transformation {
     required this.name,
     required this.power,
     required this.description,
-    this.suit = 0xFF3B4261,
-    this.trim = 0xFF4FD6BE,
-    this.pants = 0xFF2D3F76,
+    this.suit = 0xFF414B50,
+    this.trim = 0xFF83C092,
+    this.pants = 0xFF384B55,
     this.gear = Gear.none,
     this.aura = 0,
     this.auraColor = 0xFFFFFFFF,
@@ -89,7 +89,7 @@ class Transformation {
   Quote get quote => quotes[index % quotes.length];
 }
 
-const _gold = 0xFFFFD84A, _matrix = 0xFF4FD6BE;
+const _gold = 0xFFDBBC7F, _matrix = 0xFF83C092;
 
 /// (nome, pontos, descrição, moletom, detalhe, aura, cor da aura, raios)
 typedef _L = (String, int, String, int?, int?, int, int, bool);
@@ -98,40 +98,40 @@ const _levels = <_L>[
   ('Visitante (guest)', 0, 'Moletom com capuz e um terminal piscando.', null, null, 0, 0xFFFFFFFF, false),
   ('Estagiário no terminal', 40, 'Fones de ouvido para o foco total.', null, null, 0, 0xFFFFFFFF, false),
   ('Dev júnior', 120, 'O primeiro brilho verde em volta do corpo.', null, null, 1, _matrix, false),
-  ('Dev pleno', 250, 'Detalhes azuis e brilho azul-claro.', null, 0xFF82AAFF, 1, 0xFF89DDFF, false),
+  ('Dev pleno', 250, 'Detalhes azuis e brilho azul-claro.', null, 0xFFA7C080, 1, 0xFF7FBBB3, false),
   (
     'Dev sênior',
     380,
     'Notebook aberto com código brilhando e as primeiras chamas.',
     null,
-    0xFF82AAFF,
+    0xFFA7C080,
     2,
     _matrix,
     false
   ),
-  ('Tech lead', 550, 'Detalhes vermelhos e aura dourada.', null, 0xFFC53B53, 2, _gold, false),
-  ('Hacker do terminal', 800, 'Óculos escuros e raios de energia em volta.', 0xFF1B1D2B, _matrix, 2, _matrix, true),
-  ('Root', 1100, 'Moletom dourado e chamas fortes: acesso total.', 0xFFFFC777, 0xFFC53B53, 3, _gold, true),
-  ('Arquiteto de sistemas', 1500, 'Moletom azul-noite e aura azul.', 0xFF394B70, 0xFF86E1FC, 3, 0xFF86E1FC, false),
-  ('Mestre do kernel', 2000, 'Moletom vermelho e raios.', 0xFFC53B53, 0xFFFFC777, 3, 0xFFFF757F, true),
-  ('Operador da Matrix', 2600, 'Roupa prateada e uma calma total.', 0xFFE4E6EE, 0xFF737AA2, 3, 0xFFC8D3F5, false),
-  ('Desperto', 3300, 'Roupa verde-código e um anel de faíscas.', 0xFF1E5A2E, _matrix, 4, _matrix, false),
+  ('Tech lead', 550, 'Detalhes vermelhos e aura dourada.', null, 0xFFE67E80, 2, _gold, false),
+  ('Hacker do terminal', 800, 'Óculos escuros e raios de energia em volta.', 0xFF1E2326, _matrix, 2, _matrix, true),
+  ('Root', 1100, 'Moletom dourado e chamas fortes: acesso total.', 0xFFDBBC7F, 0xFFE67E80, 3, _gold, true),
+  ('Arquiteto de sistemas', 1500, 'Moletom azul-noite e aura azul.', 0xFF3C4841, 0xFF83C092, 3, 0xFF83C092, false),
+  ('Mestre do kernel', 2000, 'Moletom vermelho e raios.', 0xFFE67E80, 0xFFDBBC7F, 3, 0xFFE67E80, true),
+  ('Operador da Matrix', 2600, 'Roupa prateada e uma calma total.', 0xFFD3C6AA, 0xFF859289, 3, 0xFFD3C6AA, false),
+  ('Desperto', 3300, 'Roupa verde-código e um anel de faíscas.', 0xFF3C4841, _matrix, 4, _matrix, false),
   (
     'Quebrador de código',
     4100,
     'Roupa violeta no meio de uma tempestade de raios.',
-    0xFFC099FF,
-    0xFFFCA7EA,
+    0xFFD699B6,
+    0xFFD699B6,
     4,
-    0xFFC099FF,
+    0xFFD699B6,
     true
   ),
-  ('Senhor dos bits', 5000, 'Roupa negra e aura escura com brasas.', 0xFF0A0E0A, 0xFFFF757F, 4, 0xFFC53B53, false),
+  ('Senhor dos bits', 5000, 'Roupa negra e aura escura com brasas.', 0xFF1E2326, 0xFFE67E80, 4, 0xFFE67E80, false),
   (
     'Arquiteto da Matrix',
     6000,
     'Roupa branca e uma aura dupla gigante de código.',
-    0xFFF2F2F2,
+    0xFFFFFBEF,
     _matrix,
     5,
     _matrix,
@@ -161,7 +161,7 @@ Transformation transformationAt(int i) => _cache.putIfAbsent(i, () {
           name: name,
           power: power,
           description: desc,
-          suit: suit ?? 0xFF3B4261,
+          suit: suit ?? 0xFF414B50,
           trim: trim ?? _matrix,
           gear: i == 0
               ? Gear.none
@@ -181,11 +181,11 @@ Transformation transformationAt(int i) => _cache.putIfAbsent(i, () {
         index: i,
         name: 'O Escolhido $n',
         power: _levels.last.$2 + (n - 1) * 1500,
-        suit: hslToArgb(hue, .35, .3),
-        trim: hslToArgb((hue + 120) % 360, .6, .6),
+        suit: hslToArgb(hue, .2, .3),
+        trim: hslToArgb((hue + 120) % 360, .35, .65),
         gear: Gear.jet,
         aura: 5,
-        auraColor: hslToArgb(hue, .7, .65),
+        auraColor: hslToArgb(hue, .35, .68),
         lightning: true,
         cosmic: true,
         shades: true,

@@ -28,14 +28,14 @@ class Category {
 }
 
 const categories = <Category>[
-  Category('cuidado', 'Vitalidade', 0xFFD27E99),
-  Category('estudo', 'Mente', 0xFF7FB4CA),
-  Category('trabalho', 'Foco', 0xFF7E9CD8),
-  Category('treino', 'Força', 0xFFC34043),
-  Category('arte', 'Criatividade', 0xFF957FB8),
-  Category('espirito', 'Espírito', 0xFFE6C384),
-  Category('lazer', 'Diversão', 0xFF98BB6C),
-  Category('disciplina', 'Disciplina', 0xFFFFA066),
+  Category('cuidado', 'Vitalidade', 0xFFD699B6),
+  Category('estudo', 'Mente', 0xFF7FBBB3),
+  Category('trabalho', 'Foco', 0xFF83C092),
+  Category('treino', 'Força', 0xFFE67E80),
+  Category('arte', 'Criatividade', 0xFFC4A0C8),
+  Category('espirito', 'Espírito', 0xFFDBBC7F),
+  Category('lazer', 'Diversão', 0xFFA7C080),
+  Category('disciplina', 'Disciplina', 0xFFE69875),
 ];
 
 Category categoryOf(String key) => categories.firstWhere((c) => c.key == key, orElse: () => categories.first);

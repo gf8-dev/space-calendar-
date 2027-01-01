@@ -1,68 +1,68 @@
 import 'package:flutter/material.dart';
 
-/// Paleta Tokyo Night Moon (tema escuro) e Tokyo Night Day (tema claro).
+/// Paleta Everforest Dark Hard (tema escuro) e Everforest Light Hard (tema claro).
 ///
 /// Os nomes dos campos vêm do tema antigo e viraram só "posições" de cor:
 /// `sumiInk*` são os fundos, `fujiWhite`/`oldWhite`/`fujiGray` os textos e
-/// `carpYellow` é a cor de destaque (o azul do Tokyo Night).
+/// `carpYellow` é a cor de destaque (o verde do Everforest).
 
 /// Cores fixas dos desenhos em pixel art (personagem, cena, chama): não
-/// mudam com o tema. Sempre Tokyo Night Moon.
+/// mudam com o tema. Sempre Everforest Dark Hard.
 abstract final class Px {
-  static const sumiInk0 = Color(0xFF1B1D2B); // black
-  static const sumiInk3 = Color(0xFF222436); // bg
-  static const sumiInk4 = Color(0xFF2F334D); // bg_highlight
-  static const sumiInk5 = Color(0xFF3B4261); // fg_gutter
-  static const sumiInk6 = Color(0xFF444A73); // terminal_black
-  static const fujiWhite = Color(0xFFC8D3F5); // fg
-  static const oldWhite = Color(0xFF828BB8); // fg_dark
-  static const fujiGray = Color(0xFF636DA6); // comment
-  static const springViolet1 = Color(0xFF737AA2); // dark5
-  static const oniViolet = Color(0xFFC099FF); // magenta
-  static const crystalBlue = Color(0xFF65BCFF); // blue1
-  static const springBlue = Color(0xFF86E1FC); // cyan
-  static const lightBlue = Color(0xFF89DDFF); // blue5
-  static const waveBlue1 = Color(0xFF2D3F76); // bg_visual
-  static const waveBlue2 = Color(0xFF394B70); // blue7
-  static const springGreen = Color(0xFFC3E88D); // green
-  static const autumnGreen = Color(0xFF4FD6BE); // teal
-  static const carpYellow = Color(0xFF82AAFF); // blue (destaque)
-  static const boatYellow2 = Color(0xFFFFC777); // yellow
-  static const surimiOrange = Color(0xFFFF966C); // orange
-  static const autumnRed = Color(0xFFC53B53); // red1
-  static const waveRed = Color(0xFFFF757F); // red
-  static const sakuraPink = Color(0xFFFCA7EA); // purple
+  static const sumiInk0 = Color(0xFF1E2326); // bg_dim
+  static const sumiInk3 = Color(0xFF272E33); // bg0
+  static const sumiInk4 = Color(0xFF2E383C); // bg1
+  static const sumiInk5 = Color(0xFF414B50); // bg3
+  static const sumiInk6 = Color(0xFF495156); // bg4
+  static const fujiWhite = Color(0xFFD3C6AA); // fg
+  static const oldWhite = Color(0xFF9DA9A0); // grey2
+  static const fujiGray = Color(0xFF7A8478); // grey0
+  static const springViolet1 = Color(0xFF859289); // grey1
+  static const oniViolet = Color(0xFFD699B6); // purple
+  static const crystalBlue = Color(0xFF7FBBB3); // blue
+  static const springBlue = Color(0xFF83C092); // aqua
+  static const lightBlue = Color(0xFF7FBBB3); // blue
+  static const waveBlue1 = Color(0xFF384B55); // bg_blue
+  static const waveBlue2 = Color(0xFF3C4841); // bg_green
+  static const springGreen = Color(0xFFA7C080); // green
+  static const autumnGreen = Color(0xFF83C092); // aqua
+  static const carpYellow = Color(0xFFA7C080); // green (destaque)
+  static const boatYellow2 = Color(0xFFDBBC7F); // yellow
+  static const surimiOrange = Color(0xFFE69875); // orange
+  static const autumnRed = Color(0xFFE67E80); // red
+  static const waveRed = Color(0xFFE67E80); // red
+  static const sakuraPink = Color(0xFFD699B6); // purple
 }
 
-/// Cores da interface. O tema escuro é o Tokyo Night Moon; o claro é o
-/// Tokyo Night Day. Mudam com [light].
+/// Cores da interface. O tema escuro é o Everforest Dark Hard; o claro é o
+/// Everforest Light Hard. Mudam com [light].
 abstract final class Kanagawa {
   /// Tema claro ligado (ver Ajustes).
   static bool light = false;
 
-  static Color get sumiInk0 => light ? const Color(0xFFD0D5E3) : Px.sumiInk0;
-  static Color get sumiInk3 => light ? const Color(0xFFE1E2E7) : Px.sumiInk3;
-  static Color get sumiInk4 => light ? const Color(0xFFE9E9EC) : Px.sumiInk4;
-  static Color get sumiInk5 => light ? const Color(0xFFC4C8DA) : Px.sumiInk5;
-  static Color get sumiInk6 => light ? const Color(0xFFA8AECB) : Px.sumiInk6;
-  static Color get fujiWhite => light ? const Color(0xFF3760BF) : Px.fujiWhite;
-  static Color get oldWhite => light ? const Color(0xFF6172B0) : Px.oldWhite;
-  static Color get fujiGray => light ? const Color(0xFF848CB5) : Px.fujiGray;
-  static Color get springViolet1 => light ? const Color(0xFF68709A) : Px.springViolet1;
-  static Color get oniViolet => light ? const Color(0xFF9854F1) : Px.oniViolet;
-  static Color get crystalBlue => light ? const Color(0xFF188092) : Px.crystalBlue;
-  static Color get springBlue => light ? const Color(0xFF007197) : Px.springBlue;
-  static Color get lightBlue => light ? const Color(0xFF006A83) : Px.lightBlue;
-  static Color get waveBlue1 => light ? const Color(0xFFD5D9EC) : Px.waveBlue1;
-  static Color get waveBlue2 => light ? const Color(0xFFB7C1E3) : Px.waveBlue2;
-  static Color get springGreen => light ? const Color(0xFF587539) : Px.springGreen;
-  static Color get autumnGreen => light ? const Color(0xFF118C74) : Px.autumnGreen;
-  static Color get carpYellow => light ? const Color(0xFF2E7DE9) : Px.carpYellow;
-  static Color get boatYellow2 => light ? const Color(0xFF8C6C3E) : Px.boatYellow2;
-  static Color get surimiOrange => light ? const Color(0xFFB15C00) : Px.surimiOrange;
-  static Color get autumnRed => light ? const Color(0xFFC64343) : Px.autumnRed;
-  static Color get waveRed => light ? const Color(0xFFF52A65) : Px.waveRed;
-  static Color get sakuraPink => light ? const Color(0xFF7847BD) : Px.sakuraPink;
+  static Color get sumiInk0 => light ? const Color(0xFFF2EFDF) : Px.sumiInk0;
+  static Color get sumiInk3 => light ? const Color(0xFFFFFBEF) : Px.sumiInk3;
+  static Color get sumiInk4 => light ? const Color(0xFFF8F5E4) : Px.sumiInk4;
+  static Color get sumiInk5 => light ? const Color(0xFFE8E5D5) : Px.sumiInk5;
+  static Color get sumiInk6 => light ? const Color(0xFFBEC5B2) : Px.sumiInk6;
+  static Color get fujiWhite => light ? const Color(0xFF5C6A72) : Px.fujiWhite;
+  static Color get oldWhite => light ? const Color(0xFF829181) : Px.oldWhite;
+  static Color get fujiGray => light ? const Color(0xFF939F91) : Px.fujiGray;
+  static Color get springViolet1 => light ? const Color(0xFF829181) : Px.springViolet1;
+  static Color get oniViolet => light ? const Color(0xFFDF69BA) : Px.oniViolet;
+  static Color get crystalBlue => light ? const Color(0xFF3A94C5) : Px.crystalBlue;
+  static Color get springBlue => light ? const Color(0xFF35A77C) : Px.springBlue;
+  static Color get lightBlue => light ? const Color(0xFF3A94C5) : Px.lightBlue;
+  static Color get waveBlue1 => light ? const Color(0xFFECF5ED) : Px.waveBlue1;
+  static Color get waveBlue2 => light ? const Color(0xFFBEC5B2) : Px.waveBlue2;
+  static Color get springGreen => light ? const Color(0xFF8DA101) : Px.springGreen;
+  static Color get autumnGreen => light ? const Color(0xFF35A77C) : Px.autumnGreen;
+  static Color get carpYellow => light ? const Color(0xFF8DA101) : Px.carpYellow;
+  static Color get boatYellow2 => light ? const Color(0xFFDFA000) : Px.boatYellow2;
+  static Color get surimiOrange => light ? const Color(0xFFF57D26) : Px.surimiOrange;
+  static Color get autumnRed => light ? const Color(0xFFF85552) : Px.autumnRed;
+  static Color get waveRed => light ? const Color(0xFFF85552) : Px.waveRed;
+  static Color get sakuraPink => light ? const Color(0xFFDF69BA) : Px.sakuraPink;
 
   /// Cor de categoria (pastel) legível no tema atual.
   static Color ink(Color c) => light ? Color.lerp(c, const Color(0xFF000000), .35)! : c;

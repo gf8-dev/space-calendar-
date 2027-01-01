@@ -71,13 +71,13 @@ const _stages = <List<_P>>[
 ];
 
 const _kindColors = {
-  PlaceKind.laptop: 0xFF3CFF6B,
-  PlaceKind.server: 0xFF7FB4CA,
-  PlaceKind.cloud: 0xFFA3D4D5,
-  PlaceKind.network: 0xFF957FB8,
-  PlaceKind.mainframe: 0xFFE6C384,
-  PlaceKind.core: 0xFFFF5D62,
-  PlaceKind.matrix: 0xFF3CFF6B,
+  PlaceKind.laptop: 0xFFA7C080,
+  PlaceKind.server: 0xFF7FBBB3,
+  PlaceKind.cloud: 0xFF83C092,
+  PlaceKind.network: 0xFFD699B6,
+  PlaceKind.mainframe: 0xFFDBBC7F,
+  PlaceKind.core: 0xFFE67E80,
+  PlaceKind.matrix: 0xFFA7C080,
 };
 
 int placeHash(int n) {
@@ -108,7 +108,7 @@ Place placeAt(int index) => _cache.putIfAbsent(index, () {
         name: 'nó ${(h & 0xFFFF).toRadixString(16).padLeft(4, '0')}.matrix',
         stage: 2,
         kind: kind,
-        color: hslToArgb((h >> 8) % 360 * 1.0, .7, .62),
+        color: hslToArgb((h >> 8) % 360 * 1.0, .3, .65),
         fact: 'Um nó novo da Matrix, ainda sem mapa. A jornada não tem fim.',
       );
     });
